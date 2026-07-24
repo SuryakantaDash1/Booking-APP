@@ -8,6 +8,9 @@ function createApp() {
   app.use(cors());
   app.use(express.json());
 
+  // Routes
+  app.use("/api/slots", require("./routes/slots"));
+  app.use("/api/bookings", require("./routes/bookings"));
 
   // 404 for anything unmatched
   app.use((req, res) => {
