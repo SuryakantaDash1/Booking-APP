@@ -3,7 +3,7 @@ require("dotenv").config();
 const connectDB = require("./src/config/db");
 const createApp = require("./src/app");
 
-const PORT = process.env.PORT || 6000;
+const PORT = process.env.PORT || 5000;
 
 // Connect to the database
 async function start() {

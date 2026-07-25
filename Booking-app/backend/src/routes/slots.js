@@ -1,5 +1,6 @@
 const express = require("express");
 const Slot = require("../models/Slot");
+require("../models/Experience");
 
 const router = express.Router();
 
