@@ -1,5 +1,116 @@
-
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #1c2733;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.header h1 {
+  margin: 0 0 4px;
+}
+
+.header p {
+  margin: 0 0 24px;
+  color: #5b6b7b;
+}
+
+.message {
+  text-align: center;
+  color: #5b6b7b;
+  padding: 24px;
+}
+
+.message.error {
+  color: #b3261e;
+}
+
+.slots {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8ee;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.card-full {
+  opacity: 0.7;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-time {
+  font-weight: 600;
+}
+
+.badge {
+  font-size: 13px;
+  color: #2f6f4f;
+  background: #e6f4ec;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.badge-full {
+  color: #b3261e;
+  background: #fbe9e7;
+}
+
+.btn {
+  background: #1c6dd0;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background: #a9bdd6;
+  cursor: not-allowed;
+}
+
+.btn-light {
+  background: #eef1f5;
+  color: #33475b;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form input {
+  padding: 10px;
+  border: 1px solid #cdd7e1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.form-error {
+  color: #b3261e;
+  margin: 0;
+  font-size: 14px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
 }
